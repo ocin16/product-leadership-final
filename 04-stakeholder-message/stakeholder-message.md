@@ -1,13 +1,13 @@
-# Stakeholder Message
+# Stakeholder Message: Meridian Foundations
 
 > Module 4 · Frame the Story That Gets Executive Buy-in
 
 ## 1. The hard no
 
-> **Hard no:** _____
+> **Hard no:** We won't move engineering off field adoption, because it unlocks $10M USD and is tied to strategic goal XY; to save the renewal, sales can offer a discount instead.
 >
-> **Stakeholder:** _____
+> **Stakeholder:** The Enterprise sales lead
 
 ## 2. The message
 
-> _____
+> You still have a way to save the renewal, the head of sales has approved a discount you can offer. We will not move engineering off field adoption this quarter. That work unlocks $10M USD and is tied to the strategic goal of push the engagement rate with our app. I know this puts your target at risk and leaves you with a harder conversation with the customer. The decision stands, and I want to help you make the renewal work. Send me a list with all customers asking for this feature and their contract values and I'll bring it into our next prioritisation round in June.
