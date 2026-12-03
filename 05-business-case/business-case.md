@@ -1,25 +1,25 @@
-# Business Case
+# Business Case: Meridian Foundations
 
 > Module 5 · Build the Business Case and the Kill Line
 
-**Rock:** _____
+**Rock:** a photo markup and annotation tool for field engineers, integrated  into the daily log (KR1 + KR2)
 
 ## 1. The strategic bet
 
-> _____
+> Field users report site issues with marked-up photos in Meridian instead of texting them. More active field users means more Standard accounts upgrade to Enterprise.
 
 ## 2. The assumptions, ranked
 
-1. _____
-2. _____
-3. _____
+1. Upsell to Enterprise rises from 6% to 9%
+2. Active field users per project rise from 5% to 40% where the feature is used.
+3. Each upsell adds about $20k net ARR, the build costs $150k, and Enterprise churn stays at about 12%.
 
 ## 3. The expected return
 
-**Per customer:** _____
+**Per customer:** $20k net new ARR per upsell.
 
-**Volume target:** _____
+**Volume target:** 12 extra upsells by Q3.
 
 ## 4. The kill criterion
 
-> _____
+> If Upsell rate in accounts with markup vs a 40-account holdout without it. has not reached 2% by Q3 2027., Stop markup work and move the squad and remaining $75k to push notifications.
