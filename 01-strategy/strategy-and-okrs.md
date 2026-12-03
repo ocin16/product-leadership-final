@@ -7,14 +7,14 @@
 | Question | Your choice |
 |---|---|
 | **Winning aspiration** | Enterprise customers run complex projects with less overhead, because field crews record the job site in Meridian, which is quicker than texting. |
-| **Where to play** | Field crews at top-100 general contractors in the construction businesses, the goal is to chase new logos. We don’t compete for projects under $10M for now. |
+| **Where to play** | Field crews on projects over $10M at existing customer base (especially the big companies). We go after new logos later, once we can show field adoption. |
 | **How to win** | We know which use cases matter to large customers, like multi-site management. Being the system of record for 38 of the top 100 gives us a lot of data to harvest and a deep integration into the systems of the customers. |
-| **Capabilities required** | Find the use cases that matter most in the data we have and fix the data journey from field to office, so missing data doesn’t choke the value the software delivers. We must be obsessed with our target customers, understand their work environment and solve the problems that matter most to them. Test, learn and deliver quickly. Ensure all relevant stakeholders have easy access to Meridian. |
+| **Capabilities required** | Find the use cases that matter most in the data we have and fix the data journey from field to office, so missing data doesn’t choke the value the software delivers. We must be obsessed with our target customers, understand their work environment and solve the problems that matter most to them. Test, learn and deliver quickly. Ensure all relevant stakeholders have easy access to Meridian, logging must be faster than texting and sub contractors need to be included. |
 | **Management systems** | Split customers into tiers (eg. strategic, mid-market, small companies) with sales KPIs for each;  The share of projects with daily field logs in Meridian. |
 
 ## 2. Your one hard no
 
-> **Hard no:** Say no to features built for small companies but take them as a "easy win" if they come for free; More analytics, dashboards and ERP integrations for now.
+> **Hard no:** No features for small companies, and no new analytics, dashboards or ERP integrations this year.
 
 ## 3. OKR cascade
 
