@@ -22,4 +22,4 @@
 
 ## 4. The kill criterion
 
-> If Upsell rate in accounts with markup vs a 40-account holdout without it. has not reached 2% by Q3 2027., Stop markup work and move the squad and remaining $75k to push notifications.
+> If field use in accounts that use the markup feature isn't 10 points above the holdout 8 weeks after launch, stop markup work and move the team and remaining $75k to push notifications.
