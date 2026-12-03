@@ -4,7 +4,7 @@
 
 ## 1. The hard no
 
-> **Hard no:** We won't move engineering off field adoption, because it unlocks $10M USD and is tied to strategic goal XY; to save the renewal, sales can offer a discount instead.
+> **Hard no:** We won't move engineering off field adoption, because it unlocks $10M USD and is tied to strategic OKR "to Make Meridian the place field crews record the job site, not the group chat."; to save the renewal, sales can offer a discount instead.
 >
 > **Stakeholder:** The Enterprise sales lead
 
