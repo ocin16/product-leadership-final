@@ -10,10 +10,10 @@
 
 ## 2. The assumptions, ranked
 
-1. Upsell to Enterprise rises from 6% to 9%. 
+1. Field use drives upgrades: the Enterprise upgrade rate rises from 6% to 9% in accounts that use markup. This link is untested, so it's the riskiest.
 2. Field adoption: active field users per project rise from 5% to 40% where markup is used.
 3. Base: about 400 Standard accounts can upgrade.
-3. Economics: each upsell adds about $20k net ARR, the build costs $150k, and Enterprise churn stays at about 12%.
+4. Economics: each upsell adds about $20k net ARR, the build costs $150k, and Enterprise churn stays at about 12%.
 
 ## 3. The expected return
 
