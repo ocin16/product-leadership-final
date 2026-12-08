@@ -10,16 +10,21 @@
 
 ## 2. The assumptions, ranked
 
-1. Upsell to Enterprise rises from 6% to 9%
-2. Active field users per project rise from 5% to 40% where the feature is used.
-3. Each upsell adds about $20k net ARR, the build costs $150k, and Enterprise churn stays at about 12%.
+1. Upsell to Enterprise rises from 6% to 9%. 
+2. Field adoption: active field users per project rise from 5% to 40% where markup is used.
+3. Base: about 400 Standard accounts can upgrade.
+3. Economics: each upsell adds about $20k net ARR, the build costs $150k, and Enterprise churn stays at about 12%.
 
 ## 3. The expected return
 
-**Per customer:** $20k net new ARR per upsell.
+Per customer: $20k net new ARR per upsell.
 
-**Volume target:** 12 extra upsells by Q3.
+Volume target: 12 extra upsells by Q3, which is about $240k new ARR. That pays back the $150k build in about 8 months.
+
+If the lift holds every year, new ARR reaches about $640k by year 3, after 12% churn.
 
 ## 4. The kill criterion
 
-> If field use in accounts that use the markup feature isn't 10 points above the holdout 8 weeks after launch, stop markup work and move the team and remaining $75k to push notifications.
+Gate 1, adoption (8 weeks after launch): if field use in markup accounts isn't at least 20 points above the holdout, stop markup work and move the team and the remaining $75k to push notifications.
+
+Gate 2, revenue (end of Q3): if markup accounts haven't produced at least 6 extra upsells (half the target), stop further investment and keep the feature in maintenance only.
